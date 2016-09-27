@@ -6,9 +6,19 @@ Scratch Blocks is based on Google's [Blockly](https://developers.google.com/bloc
 #### Installation
 First, download the source code from GitHub. As this project is quickly being updated we recommend you use [git](https://git-scm.org) but you are more than welcome to [download the code](https://github.com/LLK/scratch-blocks/archive/develop.zip) directly as well.
 
-Before testing with the "Playground" or running any demos, you'll need to ensure that you have [Google's Closure Library](https://developers.google.com/closure/compiler/) installed. If you run into any trouble with this step, or see the following dialog please refer to [Google's Blockly documentation](https://developers.google.com/blockly/guides/modify/web/closure).
+If you are using the library in another project, you can also install it with npm:
+
+    npm install --save-dev scratch-blocks
+
+Before testing with the "Playground" or running any demos, you'll need to ensure that you have [Google's Closure Library](https://developers.google.com/closure/compiler/) installed. The closure library is included as a dev dependency so you can install it with a symlink:
+
+    ln -s $(npm root)/google-closure-library ../closure-library
+
+If you run into any trouble with this step, or see the following dialog please refer to [Google's Blockly documentation](https://developers.google.com/blockly/guides/modify/web/closure).
 
 ![](https://developers.google.com/blockly/images/closure-alert.png)
+
+Finally, run `npm install`, which will install the closure library and build the assets used in the playground.
 
 Once you have the code, point your browser at `tests/horizontal_playground.html` and verify that blocks can be dragged around. In addition to being the "hello world" test for Scratch Blocks, the playgrounds are also useful for testing more advanced features including event handling, right-to-left (RTL), and stack highlighting.
 
