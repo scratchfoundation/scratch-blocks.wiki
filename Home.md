@@ -10,7 +10,7 @@ If you are using the library in another project, you can also install it with np
 
     npm install --save-dev scratch-blocks
 
-Before testing with the "Playground" or running any demos, you'll need to ensure that you have [Google's Closure Library](https://developers.google.com/closure/compiler/) installed. The closure library is included as a dev dependency so you can install it with a symlink:
+Before testing with the "Playground" or running any demos, you'll need to ensure that you have [Google's Closure Library](https://developers.google.com/closure/library/) installed. The closure library is included as a dev dependency so you can install it with a symlink:
 
     ln -s $(npm root)/google-closure-library ../closure-library
 
