@@ -66,10 +66,24 @@ Configuration of the workspace is *mostly* the same between Blockly and Scratch 
 ---
 
 #### Building
-Before sharing with users, we recommend that you build and compress Scratch Blocks. Building requires [Python 2](https://www.python.org/downloads/) and an internet connection as it uses Google's online [Closure Compiler](https://developers.google.com/closure/compiler/). Once you are ready, you can build by running the following in your console:
+Before sharing with users, we recommend that you build and compress Scratch Blocks. It's possible to build locally or using Google's online [Closure Compiler](https://developers.google.com/closure/compiler/). If the build system detects that it can build locally it will do so, and otherwise it will try to build remotely.
+
+The requirements for local and remote builds are as follows:
+
+Local Build | Remote Build
+-- | --
+[NodeJS](https://nodejs.org/) | [NodeJS](https://nodejs.org/)
+[Python 2](https://www.python.org/downloads/) | [Python 2](https://www.python.org/downloads/)
+Java JRE or JDK | Internet Connection
+
+A Java runtime may be installed on your system already; you can test by typing `java` in your console. If not, it can be downloaded [here](https://java.com/en/download/). Depending on your system there may also be alternative JREs or alternative installation methods available.
+
+An Internet connection is also needed the first time you build, even for a local build, so that NPM can download necessary Node.js modules.
+
+Once you are ready, you can build by running the following in your console:
 
 ```bash
-python build.py
+npm install
 ```
 
 This will export multiple files including:
