@@ -12,4 +12,4 @@ When languages are added in [scratch-l10n](https://github.com/LLK/scratch-l10n/)
 
 1. Edit the `package.json` to refer to the version of scratch-l10n that includes the new languages.
 2. Run `npm i scratch-l10n` to install the new version
-3. Run `npm translate:sync:translations` to download new translations. Make sure there are translations for the new languages.
+3. Run `npm run translate:sync:translations` to download new translations. Make sure there are translations for the new languages.
