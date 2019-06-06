@@ -7,6 +7,15 @@ The tests ensure that the translations are consistent with the definitions. So a
 
 If you submit a PR that changes `messages.js` and you are not a Scratch Team member, the translation tests should fail. Make sure you check the 'Allow edits from maintainers' option on your PR, and then tag a Scratch Team member to push a commit to your branch that includes translations. All the tests other than `test:messages` should run correctly before you submit the PR.
 
+## Updating translations
+New and updated translations from the transifex system need to be checked in as a modification to `scratch_msgs.js`.
+
+1. Run `npm run translate:update`*
+2. There should only be changes to `scratch_msgs.js`, commit the changes and submit as a PR.
+3. Assuming the only changes are translations, you can merge the PR when the tests pass (it does not need a separate review)
+
+*Note: the translation scripts include validation checks for translations. If there are no translation errors then updating translations is only a matter of minutes. If there are translation errors, then they have to be found and fixed in transifex, and that can be more time consuming.
+
 ## Adding languages
 When languages are added in [scratch-l10n](https://github.com/LLK/scratch-l10n/), the dependency in scratch-blocks needs to be updated, and the new translations downloaded.
 
