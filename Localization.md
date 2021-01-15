@@ -19,6 +19,9 @@ New and updated translations from the transifex system need to be checked in as 
 ## Adding languages
 When languages are added in [scratch-l10n](https://github.com/LLK/scratch-l10n/), the dependency in scratch-blocks needs to be updated, and the new translations downloaded.
 
-1. Edit the `package.json` to refer to the version of scratch-l10n that includes the new languages.
-2. Run `npm i scratch-l10n` to install the new version
-3. Run `npm run translate:sync:translations` to download new translations. Make sure there are translations for the new languages.
+1. Branch scratch-blocks from develop into a feature branch called something like "add-francais"
+2. Edit the `package.json` to refer to the version of scratch-l10n that includes the new languages
+3. Run `npm i scratch-l10n` to install the new version
+4. Run `npm run translate:sync:translations` to download new translations. Make sure there are translations for the new languages.
+5. Push the branch and create a PR (example: https://github.com/LLK/scratch-blocks/pull/2079/files )
+6. Review the PR and merge to develop
